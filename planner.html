@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity Planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2>Activity Planner</h2>
+
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="planner.html">Planner</a>
+  </nav>
+
+  <div class="card">
+
+    <h3>Add / Edit Activity</h3>
+
+    <div class="row">
+
+      <div>
+        <label for="pCity">City:</label><br>
+        <input id="pCity" type="text">
+      </div>
+
+      <div>
+        <label for="pDate">Select Date:</label><br>
+        <input id="pDate" type="date">
+      </div>
+
+      <div>
+        <label for="pType">Activity Type:</label><br>
+        <select id="pType">
+          <option value="Indoor">Indoor</option>
+          <option value="Outdoor">Outdoor</option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="row">
+      <button type="button" id="addBtn">Add</button>
+      <button type="button" id="updateBtn" disabled>Update</button>
+      <button type="button" id="cancelBtn" disabled>Cancel</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Saved Plans</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>City</th>
+          <th>Date</th>
+          <th>Type</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+  </div>
+
+</div>
+
+<script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Weather Analytics Dashboard</h2>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="planner.html">Planner</a>
+</nav>
+
+<div class="card">
+  <div class="row">
+    <div>
+      <label for="cityInput">City:</label><br>
+      <input id="cityInput" type="text">
+    </div>
+
+    <div class="btn-bottom">
+      <button type="button" id="searchBtn">Search</button>
+    </div>
+  </div>
+</div>
+
+<div id="weatherCard" class="card hidden">
+  <h3 id="location"></h3>
+  <p><strong>Temperature:</strong> <span id="temp"></span> °C</p>
+  <p><strong>Description:</strong> <span id="desc"></span></p>
+  <p><strong>Average Forecast (3 days):</strong> <span id="avg"></span> °C</p>
+  <p><strong>Rain Risk:</strong> <span id="risk"></span></p>
+  <p><strong>Suggested Activity:</strong> <span id="suggest"></span></p>
+
+  <button type="button" id="saveBtn">Save to Planner</button>
+</div>
+
+</div>
+
+<script src="renderer.js"></script>
+</body>
